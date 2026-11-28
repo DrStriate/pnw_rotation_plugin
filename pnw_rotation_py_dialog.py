@@ -307,7 +307,7 @@ class PnwRotPyDialog(QtWidgets.QDialog, FORM_CLASS):
             'long': round(loc.long, 3),
             'Age': round(currentMa, 2),
             'Age_ma': int(-currentMa),
-            'Rot_Angle': round(-rot_pole.TotalRot(currentMa), 3),
+            'Rot_Angle': round(rot_pole.TotalRot(currentMa), 3),
             'Rot_Rate': round(rot_pole.Rate(currentMa), 3)
         }
       # Convert the single dictionary into a 1-row DataFrame
