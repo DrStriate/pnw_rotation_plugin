@@ -292,8 +292,7 @@ class PnwRotPyDialog(QtWidgets.QDialog, FORM_CLASS):
       self.rotPoleDisplayed = True
 
     # Code to serialize runs for paleo evaluation in ArcGIS
-    csvFileName = "YHS_path.csv"
-    csvPath = os.path.join(os.path.dirname(__file__), csvFileName)
+    csvPath = os.path.join(os.path.dirname(__file__), Path(self.filePath).with_suffix(".csv"))
     if os.path.exists(csvPath):
       os.remove(csvPath)
 
